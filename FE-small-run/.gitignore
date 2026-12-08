@@ -1,0 +1,40 @@
+# RStudio & R temporary files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Ignore all contents inside data/output folders at any depth, except .gitkeep
+data/**
+!data/**/
+!data/**/.gitkeep
+
+dataframes/**
+!dataframes/**/
+!dataframes/**/.gitkeep
+
+IDW/**
+!IDW/**/
+!IDW/**/.gitkeep
+
+k_nearest_neighbors/**
+!k_nearest_neighbors/**/
+!k_nearest_neighbors/**/.gitkeep
+
+shapefiles-rasters_domains/**
+!shapefiles-rasters_domains/**/
+!shapefiles-rasters_domains/**/.gitkeep
+
+# Large file extensions anywhere in the repo
+*.csv
+*.xlsx
+*.rds
+*.rda
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.nc
+*.zip
