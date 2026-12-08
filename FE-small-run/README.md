@@ -20,7 +20,7 @@ This implementation focuses specifically on **monitor-based feature engineering 
 
 ## Data Availability & Contact
 
-Because input datasets, spatial rasters, and intermediate outputs are large, they are not hosted directly in this repository. **The underlying data files can be transmitted upon request if necessary** to support reproduction of the workflow. For data requests or technical inquiries regarding the adapted methodology, please reach out to **Juan David Briceno**.
+Because input datasets, spatial rasters, and intermediate outputs are large, they are not hosted directly in this repository. **The underlying data files can be transmitted upon request if necessary** to support reproduction of the workflow. For data requests or technical inquiries regarding the adapted methodology, please reach out to **Juan David Briceno** (juan.david.briceno.guerrero@gmail.com).
 
 ## Getting Started
 
